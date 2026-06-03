@@ -1,0 +1,25 @@
+body{
+    margin: 20px;
+    font-family: verdana;
+}
+.avatar{
+    border:1px dotted blue;
+    width: 150px;
+    height: 200px;
+}
+.card{
+    border:1px dotted blue;
+    border-bottom: 5px solid #d8cefe;
+    padding:20px;
+    display:flex;
+    justify-content: space-around;
+    text-align: center;
+    width:400px;
+    margin-left:auto;
+    margin-right: auto;
+    background: #ddebf8;
+    color: black;
+}
+.italic{
+    font-style: italic;
+}
